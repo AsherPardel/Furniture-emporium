@@ -1,0 +1,51 @@
+p {
+  color: indigo;
+  font-size: 30px;
+  padding-left: 20px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow", sans-serif;
+}
+.description {
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+}
+.furniture-card {
+  background-color: rgb(230, 230, 230);
+  padding: 10px;
+  margin: 5px;
+  font-size: 20px;
+}
+
+h1 {
+  padding-left: 70px;
+  font-family: fantasy;
+
+  font-size: 70px;
+
+  color: purple;
+}
+h2 {
+  font-size: 30px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: blue;
+}
+.new-price {
+  color: rgb(5, 134, 5);
+  font-size: 40px;
+  font-family: "Times New Roman", Times, serif;
+}
+s {
+  color: darkred;
+  font-size: 20px;
+}
+button {
+  padding-block: 20px;
+  padding-inline: 50px;
+  background-color: yellowgreen;
+  font-size: 20px;
+  font-style: italic;
+  color: white;
+  margin-left: 400px;
+  margin-bottom: 10px;
+  border: green;
+}
